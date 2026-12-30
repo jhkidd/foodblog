@@ -1,0 +1,49 @@
+.post-navigation {
+    display: grid;
+    gap: 15px;
+
+    @include respond(sm) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.post-navigation__link {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: var(--card-padding);
+    background: var(--card-background);
+    border-radius: var(--card-border-radius);
+    box-shadow: var(--shadow-l1);
+    color: var(--card-text-color-main);
+    transition: box-shadow 0.3s ease;
+
+    &:hover {
+        box-shadow: var(--shadow-l2);
+    }
+
+    &:focus-visible {
+        outline: 2px solid var(--accent-color);
+        outline-offset: 3px;
+    }
+}
+
+.post-navigation__newer {
+    text-align: right;
+
+    @include respond(sm) {
+        grid-column: 2;
+    }
+}
+
+.post-navigation__direction {
+    color: var(--card-text-color-tertiary);
+    font-size: 1.4rem;
+}
+
+.post-navigation__title {
+    font-family: var(--article-font-family);
+    font-size: 1.8rem;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}

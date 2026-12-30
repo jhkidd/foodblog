@@ -1,0 +1,20 @@
+{{ $posts := .CurrentSection.RegularPages.ByDate.Reverse }}
+{{ $older := $posts.Prev . }}
+{{ $newer := $posts.Next . }}
+
+{{ if or $older $newer }}
+<nav class="post-navigation" aria-label="Post navigation">
+    {{ with $older }}
+    <a class="post-navigation__link post-navigation__older" href="{{ .RelPermalink }}" rel="prev">
+        <span class="post-navigation__direction">&larr; Previous post</span>
+        <span class="post-navigation__title">{{ .Title }}</span>
+    </a>
+    {{ end }}
+    {{ with $newer }}
+    <a class="post-navigation__link post-navigation__newer" href="{{ .RelPermalink }}" rel="next">
+        <span class="post-navigation__direction">Next post &rarr;</span>
+        <span class="post-navigation__title">{{ .Title }}</span>
+    </a>
+    {{ end }}
+</nav>
+{{ end }}
