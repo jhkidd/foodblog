@@ -1,8 +1,8 @@
 +++
 date = '2026-12-29T04:00:00Z'
-draft = true
-title = "Week 43 - Beetroot tostadas and a very pink mole"
-description = "Leftover pumpkin pasta, aubergine parm, and beetroot tostadas with a punchy sesame macha."
+draft = false
+title = "Week 43 - Beetroot tostadas"
+description = "In which I am applauded by real life Mexicans for my cooking."
 image = 'cover.jpg'
 +++
 
@@ -16,35 +16,33 @@ image = 'cover.jpg'
 * **Oct 23rd**: Leftover beetroot tostadas
 * **Oct 24th**: Butter, parmesan and basil pasta
 
-# October 18th and 19th: Leftover pumpkin pasta
-
-Started the week finishing off the [pumpkin and chickpea pasta](/posts/week-42/) I made on Saturday. That batch did me for three days in total.
-
 # October 20th: Aubergine parmesan and tiramisu
 
-Had aubergine parmesan with some bread, and a tub of tiramisu for afters. A fairly straightforward dinner before a bit more cooking later in the week.
+I ordered an aubergine parmesan with some bread from an italian delivery place, with a tub of tiramisu. It really does not look appetising in the photo, but it was warm and comforting.
 
 ![Aubergine parmesan with bread and a tub of tiramisu](aubergine.jpg)
 
 # October 21st: Beetroot tostadas
 
-This was a recipe from Santiago Lastra, a Mexican chef based in the UK. Tostadas are normally made with crisp corn tortillas, but his version uses ready-made poppadoms as the base. On top goes a bright pink beetroot mole, more roast beetroot, burrata and a sesame macha.
+On the wednesday I decided to make a recipe from Santiago Lastra, a michelin starred Mexican chef based in the UK. Tostadas are normally made with fried corn tortillas, but his schtick was to go for a more fusion approach, and use ingredients it's easier to find in the UK, so he uses supermarket poppadoms as the base. 
 
-The macha was the first job. It's toasted sesame seeds, garlic, vegetable oil, chilli flakes, paprika and honey, blitzed together into a spicy, sweet paste.
+[Santiago Lastra's beetroot tostadas](https://www.theguardian.com/food/2026/apr/21/mexican-food-cheesy-mushroom-costras-beetroot-tostadas-salsa-recipes-santiago-lastra-recipes)
+
+First job was to make a sesame macha. It's toasted sesame seeds, garlic, vegetable oil, chilli flakes, paprika and honey, blitzed together into a spicy, sweet paste.
 
 ![Sesame mixture for the macha](macha.jpg)
 
-For the mole I wrapped some whole beetroot in foil and roasted them for an hour and a half. Then I blended some of the roast beetroot with pine nuts, chillies and garlic to make a very pink paste.
+For the mole I wrapped whole beetroot in foil and roasted them for an hour and a half until incredibly soft. Then I blended some of the roast beetroot with toasted pine nuts, chillies and garlic to make a very pink paste.
 
 ![Roasted whole beetroot](beetroot.jpg)
 
-Once the macha and mole are made, assembling them is pretty easy. Spread a bit of mole on a poppadom, add chunks of roast beetroot and a spoon of burrata, then drizzle over the sesame macha and finish with a little basil.
+Once the macha and mole are made, assembling them is pretty easy. You spread a bit of the pink mole on a poppadom, then add some whole chunks of roast beetroot and a spoon of burrata, then drizzle over the sesame macha and finish with a little basil.
 
 ![Beetroot tostada with burrata and sesame macha](cover.jpg)
 
-The mole came out earthy and smoky, and sweeter than I was expecting. The macha was incredible, really punchy and not like anything I'd made before. I ate a load of these over Wednesday, Thursday and Friday, so the prep was well worth it.
+The mole came out earthy and smoky, and sweeter than I was expecting from the beetroots. The macha was the star of the show though, really punchy and not like anything I'd made before. A very slight tahini note as well, I guess from the ground up sesame. I ate a load of these over Wednesday, Thursday and Friday, once the prep was done it's the easiest thing in the world to assemble.
 
-I posted a picture to a Mexican cooking forum and got some mostly kind responses. Very flattering for the ego:
+I don't really make Mexican food that often, it's mostly tex-mex (i.e. slathered in melted cheese). I wanted to see what actual mexican's had to say about my attempt, so I shared some pictures to a mexican cooking website for feedback. They were mostly very sweet and encouraging, and less hung up on authenticity than I was expecting.
 
 ![A comment praising the dish](comment-1.png)
 
@@ -56,10 +54,8 @@ I posted a picture to a Mexican cooking forum and got some mostly kind responses
 
 ![A discussion about authenticity and food traditions](comment-5.png)
 
-[Santiago Lastra's beetroot tostadas](https://www.theguardian.com/food/2026/apr/21/mexican-food-cheesy-mushroom-costras-beetroot-tostadas-salsa-recipes-santiago-lastra-recipes)
+# October 24th: Cacio e pepe
 
-# October 24th: A very loose cacio e pepe
-
-Made a very basic pasta from some of the leftovers I had: ribbon pasta, butter, veggie parmesan, basil and pepper. A sort of poor man's cacio e pepe.
+Wanted something a little less intense on the palette, so I made a very basic pasta from some of the leftovers I had. Ribbon pasta, butter, veggie parmesan, basil and pepper. A sort of poor man's cacio e pepe.
 
 ![Pasta with veggie parmesan, basil and pepper](pasta.jpg)
