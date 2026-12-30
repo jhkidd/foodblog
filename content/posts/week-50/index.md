@@ -1,10 +1,10 @@
-++
-date = '2026-11-30T00:00:00Z'
++++
+date = '2026-12-29T11:00:00Z'
 draft = true
 title = "Week 50 - "
 description = ""
 image = 'cover.jpg'
-++
++++
 
 # Week Fifty: Sunday December 6th - Saturday December 12th
 
